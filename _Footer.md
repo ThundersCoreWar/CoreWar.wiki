@@ -1,1 +1,1 @@
-# [Pornhub](https://projects.intra.42.fr/corewar/mine)
+## [Pornhub](https://en.wikipedia.org/wiki/Core_War)
